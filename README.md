@@ -51,18 +51,10 @@ The goal is to uncover patterns that can guide **smarter trading strategies**.
 - Boxplots: Leverage distribution in Fear vs Greed days.
 - Bar charts: Average PnL by sentiment type.
 
-## 🎯 Key Insights
-1. **Risk control during Greed** → Avoid over-leveraging during high optimism.
-2. **Opportunities in Fear** → Consider scaling in cautiously during Fear phases.
-3. **Sentiment shifts matter** → Sudden changes in sentiment often precede volatility.
 
 ## 🚀 Tools & Libraries
 - **Python**
 - pandas, numpy, matplotlib, seaborn
 - Jupyter Notebook
 
-## 📬 Author
-- **Name:** [Your Name]  
-- **Email:** [Your Email]  
-- **GitHub:** [Your GitHub Link]  
-- **LinkedIn:** [Your LinkedIn Link]
+
